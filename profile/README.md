@@ -2,9 +2,7 @@
 
 **Sovereign Reasoning & Deterministic Risk Infrastructure**
 
-[![Jsonry Score](https://jsonry.com/badge/io.github.monaa-research/monaa-guard.svg)](https://jsonry.com/s/io.github.monaa-research/monaa-guard)
-
-[![MONAA-Guard Status on Jsonry](https://jsonry.com/status/io.github.monaa-research/monaa-guard.svg)](https://jsonry.com/s/io.github.monaa-research/monaa-guard)
+[![Jsonry Security Rank](https://img.shields.io/badge/Jsonry-%236_in_Security_·_100%25_Uptime-10B981)](https://jsonry.com/s/io.github.monaa-research/monaa-guard?ref=badge)
 
 We build fast, verifiable, Pure Safe Rust infrastructure that protects AI coding agents, cuts token waste, and keeps credentials on your own machine (`100% BYOK` — zero LLM API keys escrowed).
 
