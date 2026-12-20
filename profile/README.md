@@ -2,18 +2,15 @@
 
 **Sovereign Reasoning & Deterministic Risk Infrastructure**
 
-<a href="https://jsonry.com/s/io.github.monaa-research/monaa-guard?ref=widget">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jsonry.com/widget/io.github.monaa-research/monaa-guard.svg?theme=dark">
-    <img src="https://jsonry.com/widget/io.github.monaa-research/monaa-guard.svg?theme=light" alt="MONAA-Guard on Jsonry" width="440" height="188">
-  </picture>
-</a>
+[![Jsonry Score](https://jsonry.com/badge/io.github.monaa-research/monaa-guard.svg)](https://jsonry.com/s/io.github.monaa-research/monaa-guard)
+
+[![MONAA-Guard Status on Jsonry](https://jsonry.com/status/io.github.monaa-research/monaa-guard.svg)](https://jsonry.com/s/io.github.monaa-research/monaa-guard)
 
 We build fast, verifiable, Pure Safe Rust infrastructure that protects AI coding agents, cuts token waste, and keeps credentials on your own machine (`100% BYOK` — zero LLM API keys escrowed).
 
 ---
 
-## Flagship Open Source: [`monaa-guard`](https://github.com/monaa-research/monaa-guard) (`v0.3.3` · `Apache-2.0`)
+## Flagship Open Source: [`monaa-guard`](https://github.com/monaa-research/monaa-guard) (`v0.3.4` · `Apache-2.0`)
 
 A zero-unsafe Rust MCP wire firewall, local token compactor, and BYOK security shim (`#![forbid(unsafe_code)]`, `#![deny(clippy::unwrap_used)]`, `#![deny(clippy::expect_used)]`).
 
