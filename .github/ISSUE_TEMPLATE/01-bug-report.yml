@@ -1,0 +1,51 @@
+name: Bug Report
+description: Report a bug, crash, or unexpected behavior in a monaa-research repository.
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug!
+        - **Security vulnerability?** Report privately via GitHub Private Vulnerability Reporting or `security@monaa.tech` (see `SECURITY.md`).
+        - **NEVER paste real `.env` files, API keys, tokens, or private source code.** Always redact sensitive values first.
+
+  - type: input
+    id: environment
+    attributes:
+      label: OS, Runtime & Version
+      description: "Example: macOS 15 (arm64), monaa-guard 0.3.3."
+      placeholder: "macOS 15 (arm64), v0.3.3"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened vs. what did you expect?
+      placeholder: |
+        Actual: ...
+        Expected: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproduction Steps / Redacted Payload
+      description: Share the smallest command or redacted payload that reproduces the issue.
+      placeholder: |
+        1. Run ...
+        2. Observe ...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: safety_checks
+    attributes:
+      label: Pre-submit Checks
+      options:
+        - label: I removed all real `.env` secrets, API keys, tokens, and private source code.
+          required: true
+        - label: This is not a security vulnerability or live bypass (those go to private reporting).
+          required: true

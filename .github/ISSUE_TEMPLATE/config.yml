@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Try Live MCP Workbench (0-Install)
+    url: https://monaa.tech/workbench/
+    about: Test 80.1% clean token compaction (-87.9% closed-loop ET) and 10 µs wire-shield live in your browser.
+  - name: Security Vulnerability Report
+    url: https://github.com/monaa-research/monaa-guard/security/advisories/new
+    about: Report vulnerabilities or firewall bypasses privately (see SECURITY.md or email security@monaa.tech).
+  - name: Sovereign Reasoning & Enterprise Outreach
+    url: https://monaa.dev/
+    about: Explore Sovereign Reasoning Dispatch, custom guardrails, or partnerships with MONAA Systems & Research.

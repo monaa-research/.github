@@ -1,0 +1,38 @@
+name: Feature Request
+description: Suggest an enhancement, integration, or documentation/accessibility improvement.
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share what would help you most in this `monaa-research` project.
+        - Interested in custom enterprise policies or early access? Reach **MONAA Systems & Research** at [monaa.dev](https://monaa.dev/) or `contact@monaa.tech`.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context (Optional)
+      description: Share workarounds tried, target platforms, or links to relevant docs.
+
+  - type: checkboxes
+    id: secret_check
+    attributes:
+      label: Pre-submit Check
+      options:
+        - label: This request does not include real `.env` secrets, API keys, or private company data.
+          required: true
